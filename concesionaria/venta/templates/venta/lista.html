@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Ventas</title>
+</head>
+<body>
+    
+    <h1>Ventas</h1>
+
+    {% for venta in ventas %}
+        <p>
+           <b>Cliente:</b> {{ venta.cliente.nombre }} <br>
+           <b>Vehículo:</b> {{ venta.vehiculo.marca }} {{ venta.vehiculo.modelo }} <br>
+           <b>Fecha de Venta:</b> {{ venta.fecha_venta }} <br>
+        </p>
+    {% empty %}
+        <p>No hay ventas registradas.</p>
+    {% endfor %}
+
+</body>
+</html>

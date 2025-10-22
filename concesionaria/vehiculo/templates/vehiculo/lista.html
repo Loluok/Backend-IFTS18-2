@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Vehículos</title>
+</head>
+<body>
+
+        <h1>Vehículos</h1>
+
+    {% for v in vehiculos %}
+        <p>
+           <b>Marca:</b> {{ v.marca }} <br>
+           <b>Modelo:</b> {{ v.modelo }} <br>
+           <b>Año:</b> {{ v.anio }} <br>
+           <b>Precio:</b> ${{ v.precio }} <br>
+        </p>
+    {% empty %}
+        <p>No hay vehículos cargados.</p>
+    {% endfor %}
+    
+</body>
+</html>
